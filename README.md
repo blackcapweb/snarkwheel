@@ -2,7 +2,7 @@
 
 Spin the wheel, answer a trivia question about zkSNARKs, the manifesto, the SNARKLIST and the Zilk Road, and keep the points you win.
 
-**Play it live:** https://blackcapeth.github.io/snarkwheel/
+**Play it live:** https://blackcapweb.github.io/snarkwheel/
 
 ## How to play
 
